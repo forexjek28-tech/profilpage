@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bank BNI </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="navbar">
+        <img src="logobank.png" alt="Bank BNI" class="logo">
+        <p class="navbar_h1"><span>Selamat Datang</span>
+            <span>FIKA FAZILA</span>
+        </p>
+    </div>
+    <div class="menudancontent">
+        <div class="menu">
+            <div class="menu_dalam">
+                <P>MENU</P>
+                <div class="button_menu" onclick="showcontent('beritaa')"><button>Berita</button></div>
+                <div class="button_menu" onclick="showcontent('produk_kamii')"><button>Produk Kami</button></div>
+                <div class="button_menu"><a href="ebank.html"><button>E-Banking</button></a></div>
+            </div>
+            <div class="menu_dalam">
+                <p>KALKULATOR</p>
+                <div class="button_menu">
+                    <p class="menu_hitung">Hitung Kurs Rupiah ke Dolar</p>
+                    <a href="kursdolar.html"><button class="tambahan_menu_dalam">Hitung Kurs</button></a>
+                </div>
+            </div>
+        </div>
+        <div class="konten">
+            <div class="default" id="defaultt">
+                <h1>Tahukah anda ?</h1>
+                <p class="informasi"><span>BNI merupakan Bank BUMN (Badan Usaha Milik Negara)
+                        pertama yang menjadi perusahaan publik setelah mencatatkan
+                        sahamnya di Bursa Efek Jakarta dan Bursa Efek Surabaya pada
+                        tahun 1996.</span>
+                    <span>BNI (Bank Negara Indonesia) adalah bank milik pemerintah yang menyediakan berbagai layanan
+                        keuangan.
+                        Anda bisa mendapatkan informasi dan bantuan melalui berbagai saluran, seperti BNI Call di
+                        1500046,
+                        layanan digital seperti BNI Mobile Banking dan situs web resmi BNI, serta media sosial. Untuk
+                        layanan 24 jam, ada juga layanan chatbot AI di aplikasi BNI Call Virtual Assistant, WhatsApp
+                        Business, dan Live Chat di website.</span>
+                </p>
+                <img src="fotobni.jpg" alt="foto Bank BNI">
+            </div>
+            <div class="berita" id="beritaa">
+                <h1 class="judulberita">BERITA</h1>
+                <h1>BNI Perkuat Inklusi Keuangan dan Transaksi Digital Lewat
+                    FinExpo 2025</h1>
+                <p class="tanggalinformasi">29/10/2025 18.30.00</p>
+                <p class="informasi">PT Bank Negara Indonesia (Persero) Tbk atau BNI menegaskan
+                    komitmennya dalam memperluas literasi dan inklusi keuangan nasional
+                    dengan berpartisipasi aktif dalam ajang Financial Expo (FinExpo) 2025
+                    yang digelar di Tunjungan Plaza, Surabaya, pada 23-26 Oktober 2025.</p>
+                <img src="fotoexpo.jpeg" alt="Foto FinExpo 2025">
+                <p class="informasi">Kegiatan yang diinisiasi oleh Otoritas Jasa Keuangan (OJK) bersama
+                    kementerian, lembaga, dan pelaku industri jasa keuangan ini menjadi
+                    bagian dari rangkaian Bulan Inklusi Keuangan (BIK) 2025, dengan
+                    tema 'Inklusi Keuangan Untuk Semua, Rakyat Sejahtera, Indonesia
+                    Maju'.</p>
+                <button class="buttondefault" onclick="showcontent('defaultt')">DEFAULT</button>
+            </div>
+            <div class="produk_kami" id="produk_kamii">
+                <h1>PRODUK KAMI</h1>
+                <table border="1">
+                    <tr>
+                        <td>
+                            <p style="margin-bottom:50px;">ATM</p>
+                            <button><span>Klik Untuk</span><span>Detail</span></button>
+                        </td>
+                        <td>
+                            <p><span>Internet</span><span>Banking</span></p>
+                            <button><span>Klik Untuk</span><span>Detail</span></button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <p><span>Mobile</span><span>Banking</span></p>
+                            <button><span>Klik Untuk</span><span>Detail</span></button>
+                        </td>
+                        <td>
+                            <p style="margin-bottom:50px;">Wondr</p>
+                            <button><span>Klik Untuk</span><span>Detail</span></button>
+                        </td>
+                    </tr>
+                </table>
+                <button class="buttondefault" onclick="showcontent('defaultt')">DEFAULT</button>
+            </div>
+        </div>
+    </div>
+    <div class="footer">
+        <div>
+            <p><span>Kantor Pusat</span>
+                <span>Gedung Grha BNI</span>
+                <span>Jl. Jenderal Sudirman Kav. 1</span>
+                <span>Jakarta Pusat 10220</span>
+                <span>Indonesia</span>
+                <span>Telepon : </span>
+                <span>+62-21-2511946.</span>
+            </p>
+        </div>
+        <div class="footorkanan">
+            <p><span>BNI berizin dan diawasi oleh Otoritas Jasa Keuangan (OJK) &</span>
+                <span>Bank Indonesia (BI).</span>
+            </p>
+            <p><span>BNI merupakan peserta penjaminan Lembaga Penjamin </span>
+                <span>Simpanan (LPS). Maksimum nilai simpanan yang dijamin LPS</span>
+                <span>per Nasabah adalah Rp 2 miliar.</span>
+            </p>
+        </div>
+    </div>
+    <script>
+    function showcontent(id) {
+        let berita = document.getElementsByClassName('berita');
+        let produkkami = document.getElementsByClassName('produk_kami');
+        let def = document.getElementsByClassName('default');
+
+        function hideAll(items) {
+            for (let i = 0; i < items.length; i++) {
+                items[i].style.display = 'none';
+            }
+        }
+
+        hideAll(berita);
+        hideAll(produkkami);
+        hideAll(def);
+
+        document.getElementById(id).style.display = 'block';
+    }
+</script>
+</body>
+
+</html>
