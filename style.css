@@ -1,0 +1,386 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+}
+/* NAVBAR */
+.navbar{
+    display:flex;
+    border: 1px solid black;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    padding: none;
+    padding-left: 130px;
+    margin : 5px;
+}
+
+.navbar_h1 {
+    font-size: 30px;
+    text-align: center;
+}
+.navbar_h1 span {
+    display: block;
+}
+
+.logo {
+    position: absolute;
+    left: 20px;
+    height: 90px;
+    width: 90px;
+    padding: 10px;
+    border-radius: 50%;
+    border: 1px solid black;
+}
+
+/* NAVBAR END */
+
+/* MENU DAN CONTENT */
+
+.menudancontent {
+    display: flex;
+    gap: 20px;          
+    padding: 5px ;
+}
+
+/* MENU DAN CONTENT END */
+
+/* MENU */
+
+.menu {
+     width: 280px;
+
+}
+
+.menu_dalam {
+    padding: 30px;
+    border: 1px solid black;
+    text-align: center;
+    font-weight: bold; 
+    font-size: 25px;
+}
+
+.button_menu {
+    margin: 10px 0px;
+}
+
+.button_menu button {
+    width: 100%;
+    height: 50px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    background-color: rgb(137, 202, 255);
+}
+
+.button_menu button:hover {
+    background-color: black;
+    color: white;
+    font-size: bold;
+}
+
+.menu_hitung {
+    font-weight: normal;
+    font-size: 18px;
+}
+
+.tambahan_menu_dalam {
+    margin-bottom: 110px;
+}
+
+/* MENU END */
+
+/* ISI KONTEN  */
+
+.konten {
+    flex: 1;           
+    padding: 2px;
+    border: 1px solid black;
+    justify-content: center;
+    align-items: center;
+}
+
+.buttondefault {
+    width: 150px;
+    height: 40px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    background-color: rgb(137, 202, 255);
+    justify-content: center;
+    align-items: center;
+}
+
+.buttondefault:hover {
+    background-color: black;
+    color: white;
+    font-size: bold;
+}
+
+/* KONTEN DEFAULT */
+
+.default {
+    display: block;
+    padding: 10px;
+}
+
+.default h1{
+    text-align: center;
+}
+
+.default span {
+    display: block;
+}
+
+.default img {
+    display: block;
+    margin: 0 auto;
+    width: 400px;
+}
+
+/* KONTEN DEFAULT END */
+
+
+.informasi {
+    font-size: 20px;
+    color: grey;
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
+
+/* KONTEN BERITA  */
+
+.berita {
+    display: none;
+    padding: 10px;
+}
+
+.judulberita {
+    text-align: center;
+    margin: 40px;
+}
+
+.berita h1 {
+    font-size: 30px;
+}
+
+.tanggalinformasi {
+    font-weight: bold;
+}
+
+.berita img {
+    width: 180px;
+    border: 5px solid grey;
+    border-radius: 16px;
+    padding: 4px 15px;
+}
+
+/* KONTEN BERITA END */
+
+/* KONTEN PRODUK KAMI */
+
+.produk_kami {
+    display: none;
+    text-align: center;
+}
+
+.produk_kami h1 {
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
+
+.produk_kami table {
+    margin: 20px auto;     
+    border-collapse: collapse;
+}
+
+.produk_kami table td {
+    font-size: 25px;
+    justify-content: center;
+    text-align: center;
+    padding:  35px 100px;
+    font-weight: normal;
+}
+
+.produk_kami span {
+    display: block;
+}
+
+.produk_kami button {
+    margin: 0;
+    width: 150px;
+    font-size: 15px;
+    padding: 10px;
+    background-color: darkgrey;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.produk_kami button:hover {
+    background-color: black;
+    color: white;
+}
+
+
+/* KONTEN PRODUK KAMI END */
+
+/* FOOTER */
+
+.footer {
+    margin: 10px 5px;
+    padding: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(68, 68, 68);
+    color: white;
+}
+
+.footer p {
+    /* padding: 5px 10px; */
+    margin: 10px;
+}
+
+.footer span {
+    display: block;
+}
+
+.footerkanan {
+    float: right;
+}
+
+/* FOOTER END */
+
+/* HALAMAN E BANK */
+
+.ebank {
+    border: 1px solid black;
+    margin: 5px;
+}
+
+.ebank h1 {
+    text-align: center;
+    font-size: 30px;
+    font-weight: normal;
+    margin-bottom: 40px;
+}
+
+.container{
+    width: 650px;
+    margin: 0 auto;
+}
+
+.ebank table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.ebank td {
+    border: none;
+    padding: 0px;
+    vertical-align: middle;
+}
+
+.label {
+    width: 200px;
+    border: none;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.ebank input[type="text"] {
+    width: 100%;
+    font-size: 18px;
+    padding: 10px;
+    border: none;
+    outline: none;
+    border: 1px solid black;
+}
+
+.btn {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.ebank button {
+    padding: 10px 25px;
+    font-size: 16px;
+    background: grey;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 30px;
+}
+
+.ebank button:hover {
+    background: #ccc;
+}
+
+/* HALAMAN E BANK END */
+
+.kursdolar {
+    display: block;
+    text-align: center;
+    border: 1px solid black;
+    margin: 5px;
+}
+
+.kursdolar h1 {
+    font-size: 30px;
+    font-weight: normal;
+}
+
+.kursdolar td {
+    display: flex;
+}
+
+.inputpilihan  {
+   display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.tabel-konversi {
+    width: 70%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    font-size: 18px;
+}
+
+.tabel-konversi th {
+    width: 150px;
+    padding: 12px;
+    text-align: left;
+}
+
+.tabel-konversi td {
+    padding: 12px;
+    border: 1px solid #ccc;
+}
+
+.input-text {
+    width: 95%;
+    padding: 8px;
+    font-size: 16px;
+    border: none;
+}
+
+.btn {
+    width: 70%;
+    margin: 20px auto;
+    text-align: right;
+}
+
+.btn input {
+    padding: 10px 20px;
+    background: #ddd;
+    border: 1px solid #aaa;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 4px;
+}

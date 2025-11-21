@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Banking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="navbar">
+        <img src="logobank.png" alt="Bank BNI" class="logo">
+        <p class="navbar_h1">
+            <span>Selamat Datang</span>
+            <span>FIKA FAZILA</span>
+        </p>
+    </div>
+    <div class="kursdolar">
+        <h1>Kalkulator Konversi mata uang</h1>
+        <h2>Dollar → Rupiah | Rupiah → Dollar</h2>
+
+        <div class="container">
+
+            <form action="#" id="koversi">
+
+                <table class="tabel-konversi">
+                    <tr>
+                        <th>Pilihan</th>
+                        <td class="inputpilihan">
+                            <label><input type="radio" name="mode" id="dolar"> Dollar → Rupiah</label><br>
+                            <label><input type="radio" name="mode" id="rupiah"> Rupiah → Dollar</label>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <th>Input 1</th>
+                        <td><input type="text" name="input1" class="input-text" id="angka"></td>
+                    </tr>
+
+                    <tr>
+                        <th>Hasil</th>
+                        <td><input type="text" name="hasil" class="input-text" readonly id="hasilkonversi"></td>
+                    </tr>
+                </table>
+
+                <div class="btn">
+                    <input type="submit" value="Hitung">
+                </div>
+
+            </form>
+
+        </div>
+    </div>
+    <div class="footer">
+        <div>
+            <p>
+                <span>Kantor Pusat</span>
+                <span>Gedung Grha BNI</span>
+                <span>Jl. Jenderal Sudirman Kav. 1</span>
+                <span>Jakarta Pusat 10220</span>
+                <span>Indonesia</span>
+                <span>Telepon :</span>
+                <span>+62-21-2511946.</span>
+            </p>
+        </div>
+
+        <div class="footorkanan">
+            <p>
+                <span>BNI berizin dan diawasi oleh Otoritas Jasa Keuangan (OJK) &</span>
+                <span>Bank Indonesia (BI).</span>
+            </p>
+            <p>
+                <span>BNI merupakan peserta penjaminan Lembaga Penjamin </span>
+                <span>Simpanan (LPS). Maksimum nilai simpanan yang dijamin LPS</span>
+                <span>per Nasabah adalah Rp 2 miliar.</span>
+            </p>
+        </div>
+    </div>
+    <script>
+        var form = document.getElementById("koversi")
+        var jawaban = document.getElementById("hasilkonversi")
+
+        form.addEventListener("submit", function(e){
+            e.preventDefault()
+
+            var dolar = document.getElementById("dolar").checked
+            var rupiah = document.getElementById("rupiah").checked
+            var angka1 = parseFloat(document.getElementById("angka").value)
+
+            var konversi
+
+            if (dolar === true) {
+                konversi = "Rp." + angka1 * 16000
+            }else if (rupiah === true) {
+                konversi = "$" + angka1 / 16000 
+            } else {
+                konversi = "tidak bisa di konversi"
+            }
+
+
+            jawaban.value = konversi 
+        })
+
+        
+    </script>
+</body>
+
+</html>
